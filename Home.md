@@ -36,6 +36,6 @@ Para a modelagem do domínio, identificamos as seguintes entidades principais:
 ---
 
 ## 3. Vídeo Explicativo e Responsabilidades
-
+LINK: https://youtu.be/V3n1DqnzTbE
 
 ---
