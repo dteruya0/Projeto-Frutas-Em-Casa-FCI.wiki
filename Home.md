@@ -30,8 +30,8 @@ Para a modelagem do domínio, identificamos as seguintes entidades principais:
 | **Assinante** | Celular e Endereço | Identificar o cliente no sistema e define o local de entrega. |
 | **PlanoAssinatura** | Nome(Básico, Premium, Pro) e Número de itens | Define as regras e limites de escolha de produtos. |
 | **Produto** | Nome, Tipo(verdura, Legume ou Fruta) e Unidade de medida | Representa os itens (Fruta, Legume, Verdura) e suas unidades. |
-| **CestaSemanal** | Lista de Produtos selecionados e Status(Aguardando/Aprovado) | Armazena a seleção de produtos e o status da compra. |
-| **Pagamento** | Dados do cartão, Valor total e  Número do Protocolo | Valida a transação com a operadora e gera o protocolo. |
+| **CestaSemanal** | Status(Aguardando/Aprovado) | Status da compra. |
+| **Pagamento** | Dados do cartão, Valor total, Número do Protocolo e Status| Valida a transação com a operadora e gera o protocolo. |
 
 ---
 
@@ -39,3 +39,6 @@ Para a modelagem do domínio, identificamos as seguintes entidades principais:
 LINK: https://youtu.be/V3n1DqnzTbE
 
 ---
+
+## 4. Diagrama de Classes
+<img width="713" height="563" alt="Captura de tela de 2026-03-29 18-35-55" src="https://github.com/user-attachments/assets/0a943087-e82c-4374-8790-b4783e19b91b" />
