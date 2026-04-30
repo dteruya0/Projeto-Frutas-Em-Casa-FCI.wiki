@@ -28,10 +28,13 @@ Para a modelagem do domínio, identificamos as seguintes entidades principais:
 | Classe | Atributos |Responsabilidade |
 | :--- | :--- | :--- |
 | **Assinante** | Celular e Endereço | Identificar o cliente no sistema e define o local de entrega. |
-| **PlanoAssinatura** | Nome(Básico, Premium, Pro) e Número de itens | Define as regras e limites de escolha de produtos. |
-| **Produto** | Nome, Tipo(verdura, Legume ou Fruta) e Unidade de medida | Representa os itens (Fruta, Legume, Verdura) e suas unidades. |
+| **Plano** | Tipo(Básico, Premium, Pro), maxintems e o preço do plano | Define as regras e limites de escolha de produtos. |
+| **Assinatura** | status(ativo, cancelado etc), diaCobrança, plano e dataInicio | Representa os detalhes de uma assinatura específica. |
+| **Produto** | Nome, categoria(verdura, Legume ou Fruta), Unidade de medida e preço | Representa os itens (Fruta, Legume, Verdura) e suas unidades. |
 | **CestaSemanal** | Status(Aguardando/Aprovado) | Status da compra. |
-| **Pagamento** | Dados do cartão, Valor total, Número do Protocolo e Status| Valida a transação com a operadora e gera o protocolo. |
+| **Pagamento** | dataPagamento, valor, id e Status| Valida a transação com a operadora e gera o protocolo. |
+| **Protocolo** | numProtocolo, dataEmissao| Protocolo gerado a partir de um pagamento em especifico|
+
 
 ---
 
