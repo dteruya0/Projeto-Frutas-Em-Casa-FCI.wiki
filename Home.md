@@ -41,10 +41,12 @@ LINK: https://youtu.be/V3n1DqnzTbE
 ---
 
 ## 4. Diagrama de Classes
-<img width="1079" height="646" alt="image" src="https://github.com/user-attachments/assets/c6c2449f-88d9-466e-be2f-25ab6e6a5390" />
+<img width="1082" height="644" alt="image" src="https://github.com/user-attachments/assets/5707af44-d16d-427e-832e-20b79df9708d" />
+
 
 
 
 ## 5. Diagrama de Sequência
-<img width="1053" height="710" alt="image" src="https://github.com/user-attachments/assets/98bc6e13-d7d5-499b-95d4-141644a27d99" />
+<img width="1112" height="742" alt="image" src="https://github.com/user-attachments/assets/29e5baf9-2dd7-4d25-abf1-d613f2239ad8" />
+
 
