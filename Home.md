@@ -47,6 +47,7 @@ LINK: https://youtu.be/V3n1DqnzTbE
 
 
 ## 5. Diagrama de Sequência
-<img width="1112" height="742" alt="image" src="https://github.com/user-attachments/assets/29e5baf9-2dd7-4d25-abf1-d613f2239ad8" />
+<img width="1118" height="746" alt="image" src="https://github.com/user-attachments/assets/727e5d94-755a-4993-aebc-0746742d22e8" />
+
 
 
