@@ -41,4 +41,4 @@ LINK: https://youtu.be/V3n1DqnzTbE
 ---
 
 ## 4. Diagrama de Classes
-<img width="713" height="563" alt="Captura de tela de 2026-03-29 18-35-55" src="https://github.com/user-attachments/assets/0a943087-e82c-4374-8790-b4783e19b91b" />
+<img width="1146" height="655" alt="image" src="https://github.com/user-attachments/assets/3216206d-a668-4e20-9a48-9c7d500e819b" />
