@@ -42,3 +42,7 @@ LINK: https://youtu.be/V3n1DqnzTbE
 
 ## 4. Diagrama de Classes
 <img width="1146" height="655" alt="image" src="https://github.com/user-attachments/assets/3216206d-a668-4e20-9a48-9c7d500e819b" />
+
+## 5. Diagrama de Sequência
+<img width="1053" height="710" alt="image" src="https://github.com/user-attachments/assets/98bc6e13-d7d5-499b-95d4-141644a27d99" />
+
