@@ -51,4 +51,6 @@ LINK: https://youtu.be/V3n1DqnzTbE
 
 Nota: Alguns parâmetros foram simplificados como "dados" para priorizar a clareza visual e evitar a poluição do diagrama; entretanto, tais parametros estão de acordo com as definições do Diagrama de Classes. Além disso, as etapas de escolha de frutas, legumes e verduras foram representadas de forma linear, em vez de utilizar estruturas de loop, para reduzir a complexidade do diagrama e facilitar a compreensão do fluxo principal.
 
+## 6. Diagrama de Classe de Projeto
+<img width="744" height="720" alt="image" src="https://github.com/user-attachments/assets/64d53625-3c64-4c9e-89b0-87c9d9c1385b" />
 
