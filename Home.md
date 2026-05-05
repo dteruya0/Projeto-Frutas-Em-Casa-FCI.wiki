@@ -49,8 +49,9 @@ LINK: https://youtu.be/V3n1DqnzTbE
 ## 5. Diagrama de Sequência
 <img width="1050" height="854" alt="image" src="https://github.com/user-attachments/assets/6561e568-50c9-4ca4-972d-e1490316220c" />
 
-Nota: Alguns parâmetros foram simplificados como "dados" para priorizar a clareza visual e evitar a poluição do diagrama; entretanto, tais parametros estão de acordo com as definições do Diagrama de Classes. Além disso, as etapas de escolha de frutas, legumes e verduras foram representadas de forma linear, em vez de utilizar estruturas de loop, para reduzir a complexidade do diagrama e facilitar a compreensão do fluxo principal.
+Nota: Alguns parâmetros foram simplificados como "dados" para priorizar a clareza visual e evitar a poluição do diagrama; entretanto, tais parametros estão de acordo com as definições do Diagrama de Classes. Além disso, as etapas de escolha de frutas, legumes e verduras que deveriam estar em loop, foram representadas de forma linear, em vez de utilizar estruturas de loop, para reduzir a complexidade do diagrama e facilitar a compreensão do fluxo principal.
 
 ## 6. Diagrama de Classe de Projeto
-<img width="744" height="720" alt="image" src="https://github.com/user-attachments/assets/c975a78a-1e80-4750-9d64-6fd0215ad645" />
+<img width="623" height="520" alt="image" src="https://github.com/user-attachments/assets/5dad10c1-c2e8-4580-81a0-bede8c65c7b3" />
+
 
