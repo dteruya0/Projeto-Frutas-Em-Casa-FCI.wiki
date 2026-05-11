@@ -50,7 +50,10 @@ LINK: https://youtu.be/V3n1DqnzTbE
 <img width="1364" height="783" alt="image" src="https://github.com/user-attachments/assets/e53a670e-ce77-4570-bce1-ac6e3548a53c" />
 
 ## 6. Diagrama de Classe de Projeto
-<img width="744" height="720" alt="image" src="https://github.com/user-attachments/assets/00fe553a-ee0c-4f0a-8ccd-55161381ef78" />
+<img width="1283" height="674" alt="image" src="https://github.com/user-attachments/assets/554bd80b-12d9-4cde-989a-6aaefd06ba84" />
+
+
+
 
 
 
