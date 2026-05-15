@@ -52,7 +52,7 @@ LINK: https://youtu.be/V3n1DqnzTbE
 ## 6. Diagrama de Classe de Projeto
 <img width="1283" height="674" alt="image" src="https://github.com/user-attachments/assets/554bd80b-12d9-4cde-989a-6aaefd06ba84" />
 
-## 3. Vídeo Explicativo Implementação em Java
+## 7. Vídeo Explicativo Implementação em Java
 LINK: https://youtu.be/0Nk83-FrlLE
 
 
